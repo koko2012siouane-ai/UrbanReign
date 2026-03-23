@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Reign</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HUD -->
+<div id="hud">
+  <div id="money">💰 0$</div>
+  <div id="weapon">🔫 مسدس</div>
+  <div id="ammo">رصاص: ∞</div>
+  <div id="fps">FPS: 0</div>
+  <div id="stars">⭐ 0</div>
+</div>
+
+<!-- Mini Map -->
+<canvas id="map" width="150" height="150"></canvas>
+
+<!-- Mission Box -->
+<div id="missionBox">
+  <h4 id="mTitle">مهمة</h4>
+  <p id="mDesc">...</p>
+</div>
+
+<!-- متجر الأسلحة -->
+<div id="shop">
+  <h3>🛒 متجر الأسلحة</h3>
+  <button onclick="buyWeapon('pistol',0)">مسدس (مجاني أول مرة)</button>
+  <button onclick="buyWeapon('ump',50)">UMP - 50$</button>
+  <button onclick="buyWeapon('shotgun',100)">Shotgun - 100$</button>
+  <button onclick="buyWeapon('sniper',200)">Sniper - 200$</button>
+  <button onclick="buyWeapon('rpg',400)">RPG - 400$</button>
+  <button onclick="toggleShop()">❌</button>
+</div>
+
+<!-- أزرار التحكم -->
+<div id="joystick">
+  <button onclick="move('up')">⬆</button>
+  <button onclick="move('left')">⬅</button>
+  <button onclick="move('right')">➡</button>
+  <button onclick="move('down')">⬇</button>
+</div>
+
+<button id="jump" onclick="jump()">⤴ قفز</button>
+<button id="fire" onclick="shoot()">🔥 إطلاق</button>
+<button id="openShop" onclick="toggleShop()">🛒 متجر</button>
+<button onclick="changeColor()">🎨 لون اللاعب</button>
+<button onclick="toggleDayNight()">🌙 / ☀️</button>
+<button onclick="toggleView()">👁️ FPS/TPS</button>
+<div id="graphics">
+  <button onclick="setGraphics('low')">🟢 صغير</button>
+  <button onclick="setGraphics('medium')">🟡 متوسط</button>
+  <button onclick="setGraphics('ultra')">🔴 فائق</button>
+</div>
+
+<!-- أصوات -->
+<audio id="shootSound" src="shoot.mp3"></audio>
+<audio id="explosionSound" src="explosion.mp3"></audio>
+<audio id="stepSound" src="step.mp3"></audio>
+
+<!-- لعبة 3D -->
+<canvas id="game"></canvas>
+<script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

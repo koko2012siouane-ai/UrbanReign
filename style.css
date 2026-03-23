@@ -1,0 +1,45 @@
+body { margin:0; overflow:hidden; background:black; font-family:Arial; }
+
+#hud {
+ position:fixed; top:10px; left:10px;
+ background:rgba(0,0,0,0.6);
+ color:white; padding:10px; border-radius:10px;
+ font-size:14px;
+}
+
+#joystick {
+ position:fixed; bottom:20px; left:20px;
+ display:grid; grid-template-columns:40px 40px 40px; gap:5px;
+}
+#joystick button, #jump, #fire, #openShop {
+ font-size:18px; padding:10px; border:none; border-radius:10px;
+}
+
+#jump { position:fixed; bottom:20px; right:20px; }
+#fire { position:fixed; bottom:80px; right:20px; }
+#openShop { position:fixed; top:10px; right:10px; }
+
+#shop {
+ display:none; position:fixed; top:50%; left:50%;
+ transform:translate(-50%,-50%);
+ background:#222; color:white; padding:20px; border-radius:15px;
+}
+#shop button { width:100%; margin:5px 0; }
+
+#missionBox{
+ position:fixed; bottom:10px; left:50%;
+ transform:translateX(-50%);
+ background:rgba(0,0,0,0.7); color:white;
+ padding:10px 15px; border-radius:10px;
+}
+
+#map{
+ position:fixed; top:10px; right:10px;
+ border:2px solid white; background:black;
+}
+
+#graphics{
+ position:fixed; top:100px; right:10px;
+ background:rgba(0,0,0,0.5); padding:10px; border-radius:10px;
+}
+#graphics button{display:block;margin:5px;}
